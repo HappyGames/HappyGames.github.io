@@ -1,0 +1,7 @@
+# Authorized Sellers for Apps (app-ads.txt) — HGWorks Studio / Turbo Craft (com.hgworks.race)
+# Replace the placeholder publisher ID below with the exact line shown in:
+#   Google AdMob Console -> Apps -> View all apps -> app-ads.txt
+# Format: google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+#
+# Uncomment and fill your real Publisher ID before enabling production AdMob ads:
+# google.com, pub-REPLACE_WITH_PUBLISHER_ID, DIRECT, f08c47fec0942fa0
