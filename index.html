@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en" data-title-en="HGWorks Studio — Mobile Games &amp; Support" data-title-zh="HGWorks Studio — 游戏官网与支持中心">
+<html lang="en" data-lang="en" data-title-en="HGWorks Studio — Mobile Games &amp; hgEngine" data-title-zh="HGWorks Studio — 独立手游与全自研 hgEngine 游戏引擎">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HGWorks Studio — Mobile Games &amp; Support</title>
-  <meta name="description" content="Official game catalog, privacy policies, terms of service, and player support portal for HGWorks Studio mobile games.">
+  <title>HGWorks Studio — Mobile Games &amp; hgEngine</title>
+  <meta name="description" content="Official hub for HGWorks Studio mobile games and hgEngine, our 100% proprietary cross-platform C++ 2D/3D game engine.">
   <meta name="theme-color" content="#16204a">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2316204a'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-weight='900' font-size='28' fill='%2300d4ff'%3EHG%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/png" href="./assets/hgengine-icon.png">
   <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
@@ -16,16 +16,18 @@
     <div class="header-inner">
       <div class="top-bar">
         <a class="brand" href="./">
-          <span class="brand-mark" aria-hidden="true">HG</span>
+          <img src="./assets/hgengine-icon.png" alt="HGWorks Studio and hgEngine emblem" width="44" height="44">
           <span class="brand-name">
             <span class="brand-title">HGWorks Studio</span>
-            <span class="brand-sub"><span data-lang-section="en">Independent Mobile Game Studio</span><span data-lang-section="zh">独立手游工作室</span></span>
+            <span class="brand-sub"><span data-lang-section="en">Games &amp; Proprietary hgEngine</span><span data-lang-section="zh">独立手游 · 全自研 hgEngine 引擎</span></span>
           </span>
         </a>
         <div class="nav-group">
           <nav class="site-nav" aria-label="Primary">
-            <a href="./" aria-current="page"><span data-lang-section="en">Games</span><span data-lang-section="zh">全部游戏</span></a>
-            <a href="./turbocraft/"><span data-lang-section="en">Turbo Craft</span><span data-lang-section="zh">手搓车神</span></a>
+            <a href="#games" data-lang-section="en">Games</a>
+            <a href="#zh-games" data-lang-section="zh">旗下游戏</a>
+            <a href="#engine" data-lang-section="en">hgEngine</a>
+            <a href="#zh-engine" data-lang-section="zh">自研引擎</a>
             <a href="./turbocraft/privacy/"><span data-lang-section="en">Privacy</span><span data-lang-section="zh">隐私政策</span></a>
             <a href="./turbocraft/support/"><span data-lang-section="en">Support</span><span data-lang-section="zh">玩家支持</span></a>
           </nav>
@@ -38,18 +40,29 @@
 
       <div data-lang-section="en">
         <h1 class="hero-title">HGWorks Studio</h1>
-        <p class="hero-lead">Fast, tactile 3D arcade games crafted for Android and iOS — built with offline-friendly play, clean visuals, and transparent privacy practices.</p>
+        <p class="hero-lead">Independent mobile game studio powered by <strong>hgEngine</strong> — our 100% proprietary C++ 2D/3D cross-platform game engine built for 60 FPS arcade action, compact builds, and seamless multi-platform publishing.</p>
+        <div class="meta-pills">
+          <span class="pill">100% In-House C++ Engine</span>
+          <span class="pill">Metal · OpenGL ES · WebGL</span>
+          <span class="pill">iOS · Android · MiniGames · Desktop</span>
+        </div>
       </div>
 
       <div data-lang-section="zh">
         <h1 class="hero-title">HGWorks Studio</h1>
-        <p class="hero-lead">专注打造明快爽快的 3D 街机与休闲手游，支持离线畅玩，并公开提供旗下全部游戏的隐私政策、服务条款与玩家支持。</p>
+        <p class="hero-lead">专注打造明快爽快的 3D 街机与休闲手游，全线作品均基于全自研跨平台 C++ 2D/3D 游戏引擎 <strong>hgEngine</strong> 构建，兼顾 60 FPS 流畅体验、超轻量包体与多端一体化发行。</p>
+        <div class="meta-pills">
+          <span class="pill">全自研 C++ 2D/3D 引擎</span>
+          <span class="pill">Metal · OpenGL ES · WebGL</span>
+          <span class="pill">iOS · Android · 微信小游戏 · 桌面端</span>
+        </div>
       </div>
     </div>
   </header>
 
   <main id="main-content" class="page-main">
-    <section class="card" data-lang-section="en">
+    <!-- ==================== GAMES CATALOG ==================== -->
+    <section id="games" class="card" data-lang-section="en">
       <h2>Our Games</h2>
       <div class="games-grid">
         <article class="game-card">
@@ -57,7 +70,7 @@
             <img src="./turbocraft/assets/icon.png" alt="Turbo Craft app icon" width="68" height="68">
             <div class="game-card-meta">
               <h3 class="game-card-title">Turbo Craft</h3>
-              <div class="game-card-id">Android &amp; iOS · <code>com.hgworks.race</code></div>
+              <div class="game-card-id">Android &amp; iOS · <code>com.hgworks.race</code> · Powered by hgEngine</div>
             </div>
           </div>
           <p class="game-card-desc">Hand-craft 8-part 3D voxel supercars, drift closed kart circuits, and blast down sunlit coastal highways in fast one-hand arcade racing.</p>
@@ -71,7 +84,7 @@
       </div>
     </section>
 
-    <section class="card" data-lang-section="zh">
+    <section id="zh-games" class="card" data-lang-section="zh">
       <h2>旗下游戏</h2>
       <div class="games-grid">
         <article class="game-card">
@@ -79,7 +92,7 @@
             <img src="./turbocraft/assets/icon.png" alt="手搓车神图标" width="68" height="68">
             <div class="game-card-meta">
               <h3 class="game-card-title">手搓车神 · Turbo Craft</h3>
-              <div class="game-card-id">Android / iOS · <code>com.hgworks.race</code></div>
+              <div class="game-card-id">Android / iOS · <code>com.hgworks.race</code> · 基于 hgEngine 打造</div>
             </div>
           </div>
           <p class="game-card-desc">一指划屏漂移与氮气狂飙，收集芯片在 3D 体素车间亲手组装 8 槽位满改超跑，畅玩经典百关闯关与卡丁漂移赛。</p>
@@ -93,20 +106,215 @@
       </div>
     </section>
 
+    <!-- ==================== PROPRIETARY ENGINE (ENGLISH) ==================== -->
+    <section id="engine" class="card" data-lang-section="en">
+      <h2>Our Proprietary Engine — hgEngine</h2>
+      <div class="engine-banner">
+        <img src="./assets/hgengine-icon.png" alt="hgEngine logo" width="68" height="68">
+        <div class="engine-banner-body">
+          <h3 class="engine-banner-title"><span class="engine-accent">hg</span>Engine · Fully In-House 2D/3D Game Engine</h3>
+          <p class="engine-banner-sub">Engineered completely in-house in modern C++ with zero third-party engine runtime dependencies — giving us full control over rendering performance, binary size, and platform compliance.</p>
+        </div>
+      </div>
+
+      <p><strong>hgEngine</strong> is HGWorks Studio's unified 2D and 3D runtime and toolchain, built from first principles for fast iteration and production-grade mobile performance. Every subsystem—from the GPU hardware abstraction layer and shader compiler to the declarative UI engine, voxel mesh baker, cloud storage sync, and visual desktop editor—is authored and maintained in-house.</p>
+
+      <div class="tag-row" aria-label="Supported target platforms">
+        <span class="tag">iOS (Metal)</span>
+        <span class="tag">Android (OpenGL ES · 16 KB ARM64)</span>
+        <span class="tag">WeChat MiniGame (WASM / WebGL)</span>
+        <span class="tag">WebGL</span>
+        <span class="tag">macOS (Metal)</span>
+        <span class="tag">Windows</span>
+        <span class="tag">HarmonyOS (OHOS)</span>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-tile">
+          <h3>Multi-Backend RHI &amp; Frame Graph</h3>
+          <p>A backend-neutral rendering abstraction (<code>hg::rhi</code> / <code>hg::render</code>) driving native <strong>Apple Metal</strong>, <strong>OpenGL ES</strong>, Desktop OpenGL, and <strong>WebGL</strong> from unified render queues, paired with our in-house <code>hgshaderc</code> cross-compiler.</p>
+        </article>
+        <article class="feature-tile">
+          <h3>High-Throughput 3D &amp; Voxel Pipeline</h3>
+          <p><code>hg::engine3d</code> combines a lightweight 3D scene graph, skeletal &amp; node animation, 3D physics, and particle systems with single-batch vertex-color voxel baking (<code>BoxModel</code>) for crisp 60 FPS worlds with minimal draw calls.</p>
+        </article>
+        <article class="feature-tile">
+          <h3>HGUI Declarative UI &amp; Vector Shapes</h3>
+          <p>Data-driven <code>.ui</code> layouts with responsive anchor/stretch scaling across every phone and tablet aspect ratio, procedural vector <code>ShapeBuilder</code> UI rendering, and multi-script FreeType localization without atlas bloat.</p>
+        </article>
+        <article class="feature-tile">
+          <h3>Compile-Time Isolated Platform Modules</h3>
+          <p>Dedicated <code>hg::storage</code> and <code>hg::commerce</code> modules compile exactly one platform backend per target: atomic local saves with conflict-free cloud merge (iCloud / Play Games / WeChat Cloud), StoreKit / Play Billing IAP, and AdMob + UMP/ATT consent.</p>
+        </article>
+        <article class="feature-tile">
+          <h3>Ultra-Compact Package Footprint</h3>
+          <p>Designed for instant downloads and strict mini-game budgets: zero bloated third-party runtimes, selective shader allowlists, per-platform resource pruning, and deterministic static CMake builds.</p>
+        </article>
+        <article class="feature-tile">
+          <h3>hgEditor &amp; Automated Asset Pipelines</h3>
+          <p>Backed by our native desktop <strong>hgEditor</strong> (UI, 3D Scene, Particle, and Data inspectors) alongside automated Excel-to-binary config compilers (<code>CfgByteBuf</code>), localization pipelines, and one-command cross-platform build scripts.</p>
+        </article>
+      </div>
+
+      <h3>Modular Architecture</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Layer</th>
+              <th>Module</th>
+              <th>Core Responsibilities</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Foundation</strong></td>
+              <td><code>hg::core</code> · <code>hg::platform</code></td>
+              <td>Math, memory &amp; logging utilities, networking, native windowing, input, and platform lifecycle across mobile, desktop, and web.</td>
+            </tr>
+            <tr>
+              <td><strong>Graphics &amp; RHI</strong></td>
+              <td><code>hg::rhi</code> · <code>hg::render</code></td>
+              <td>Metal / OpenGL ES / WebGL device backends, frame recording, 2D/3D render queues, RTT framebuffers, materials, and <code>hgshaderc</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>3D Engine</strong></td>
+              <td><code>hg::engine3d</code> · <code>hg::scene</code></td>
+              <td>3D scene graph, mesh &amp; skeletal animation, 3D rigid-body physics, 3D billboard/mesh particles, and batched voxel geometry.</td>
+            </tr>
+            <tr>
+              <td><strong>2D &amp; HGUI</strong></td>
+              <td><code>hg::engine2d</code> · <code>hg::ui</code></td>
+              <td>2D scene graph, declarative <code>.ui</code> layout loader, procedural vector shape canvas, font rendering, and cross-platform audio.</td>
+            </tr>
+            <tr>
+              <td><strong>Gameplay &amp; Data</strong></td>
+              <td><code>hg::gameplay</code> · <code>hg::cfg</code></td>
+              <td>Navigation, AI, 2D physics, optional Lua scripting, and strongly-typed zero-overhead binary configuration tables.</td>
+            </tr>
+            <tr>
+              <td><strong>Live Services</strong></td>
+              <td><code>hg::storage</code> · <code>hg::commerce</code></td>
+              <td>Atomic local KV/slot persistence, declarative cloud-save merge, serverless IAP &amp; restore, rewarded/interstitial ads, and GDPR/ATT hooks.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== PROPRIETARY ENGINE (CHINESE) ==================== -->
+    <section id="zh-engine" class="card" data-lang-section="zh">
+      <h2>全自研游戏引擎 — hgEngine</h2>
+      <div class="engine-banner">
+        <img src="./assets/hgengine-icon.png" alt="hgEngine 品牌图标" width="68" height="68">
+        <div class="engine-banner-body">
+          <h3 class="engine-banner-title"><span class="engine-accent">hg</span>Engine · 完全自主研发的跨平台 2D/3D 游戏引擎</h3>
+          <p class="engine-banner-sub">基于现代 C++ 从底层自主打造，无第三方商业引擎黑盒依赖——让我们对渲染性能、安装包体积、启动速度与各平台合规细节拥有 100% 掌控力。</p>
+        </div>
+      </div>
+
+      <p><strong>hgEngine</strong> 是 HGWorks Studio 自主设计并持续迭代的一体化 2D/3D 游戏运行时与工具链。从底层图形硬件抽象层（RHI）、跨平台着色器编译器、数据驱动 UI 框架、单批次体素烘焙管线，到跨端云存档、商业化隔离模块与桌面可视化编辑器，全部核心子系统均由团队自研维护。</p>
+
+      <div class="tag-row" aria-label="支持的目标平台">
+        <span class="tag">iOS（Metal）</span>
+        <span class="tag">Android（OpenGL ES · 16 KB ARM64）</span>
+        <span class="tag">微信小游戏（WASM / WebGL）</span>
+        <span class="tag">WebGL</span>
+        <span class="tag">macOS（Metal）</span>
+        <span class="tag">Windows</span>
+        <span class="tag">HarmonyOS（鸿蒙）</span>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-tile">
+          <h3>多后端 RHI 与统一帧渲染管线</h3>
+          <p>基于后端无关的图形抽象层（<code>hg::rhi</code> / <code>hg::render</code>），一套渲染队列原生驱动 <strong>Apple Metal</strong>、<strong>OpenGL ES</strong>、桌面 OpenGL 与 <strong>WebGL</strong>，配合自研 <code>hgshaderc</code> 离线着色器交叉编译。</p>
+        </article>
+        <article class="feature-tile">
+          <h3>高性能 3D 与单批次体素管线</h3>
+          <p><code>hg::engine3d</code> 完整集成 3D 场景图、骨骼与节点动画、3D 物理与 3D 粒子系统，并内置静态顶点色体素烘焙器（<code>BoxModel</code>），以极低 Draw Call 与零贴图膨胀实现 60 FPS 精致 3D 画面。</p>
+        </article>
+        <article class="feature-tile">
+          <h3>HGUI 数据驱动 UI 与程序化矢量绘制</h3>
+          <p>采用声明式 <code>.ui</code> 布局文档实现全比例自适应锚点排版，结合原生矢量 <code>ShapeBuilder</code> 界面绘制与多语种 FreeType 自动限宽排版，兼顾清晰度与极低内存占用。</p>
+        </article>
+        <article class="feature-tile">
+          <h3>编译期平台隔离的存储与商业化模块</h3>
+          <p>独立的 <code>hg::storage</code> 与 <code>hg::commerce</code> 模块按目标平台单后端编译：支持原子本地存档与无冲突云合并（iCloud / Play Games / 微信云），无缝对接 StoreKit、Play Billing 与 AdMob（含 UMP/ATT 授权）。</p>
+        </article>
+        <article class="feature-tile">
+          <h3>极致轻量包体与小游戏深度优化</h3>
+          <p>面向移动首发与严苛小游戏首包限制深度裁剪：无冗余运行库、支持着色器白名单按需打包、分平台资源排除清单与确定性 CMake 静态构建。</p>
+        </article>
+        <article class="feature-tile">
+          <h3>hgEditor 编辑器与自动化数据管线</h3>
+          <p>配套原生桌面编辑器 <strong>hgEditor</strong>（支持 UI、3D 场景、粒子与配置实时检视），以及自动化 Excel 转二进制配置表管线（<code>CfgByteBuf</code>）、多语言同步脚本与一键跨端构建工具。</p>
+        </article>
+      </div>
+
+      <h3>核心模块架构</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>层级</th>
+              <th>引擎模块</th>
+              <th>核心能力</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>基础与平台层</strong></td>
+              <td><code>hg::core</code> · <code>hg::platform</code></td>
+              <td>数学库、基础工具、日志与网络通信、跨移动端/桌面端/Web 的窗口与输入生命周期管理。</td>
+            </tr>
+            <tr>
+              <td><strong>图形与 RHI 层</strong></td>
+              <td><code>hg::rhi</code> · <code>hg::render</code></td>
+              <td>Metal / OpenGL ES / WebGL 渲染后端、帧录制与 2D/3D 队列、离屏渲染（RTT）、材质系统与 <code>hgshaderc</code>。</td>
+            </tr>
+            <tr>
+              <td><strong>3D 引擎层</strong></td>
+              <td><code>hg::engine3d</code> · <code>hg::scene</code></td>
+              <td>3D 场景图、网格与骨骼动画、3D 刚体物理、3D 粒子发射器以及单批次合并体素网格管线。</td>
+            </tr>
+            <tr>
+              <td><strong>2D 与 HGUI 层</strong></td>
+              <td><code>hg::engine2d</code> · <code>hg::ui</code></td>
+              <td>2D 场景图、声明式 <code>.ui</code> 布局加载器、矢量 <code>ShapeBuilder</code> 画布、字体排版与跨平台音频引擎。</td>
+            </tr>
+            <tr>
+              <td><strong>玩法与配置层</strong></td>
+              <td><code>hg::gameplay</code> · <code>hg::cfg</code></td>
+              <td>寻路导航、AI、2D 物理、可选 Lua 脚本扩展以及强类型零开销二进制配置表运行时。</td>
+            </tr>
+            <tr>
+              <td><strong>云档与商业化层</strong></td>
+              <td><code>hg::storage</code> · <code>hg::commerce</code></td>
+              <td>原子本地 KV/槽位存档、声明式多端云合并、无服务器内购与恢复购买、激励/插屏广告及 GDPR/ATT 合规。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
     <section class="card" data-lang-section="en">
       <h2>Studio Contact</h2>
-      <p>For player support, billing assistance, press inquiries, or privacy requests across any HGWorks Studio title, email <a href="mailto:happygames1688@gmail.com">happygames1688@gmail.com</a>.</p>
+      <p>For player support, billing assistance, technical inquiries about <strong>hgEngine</strong>, or privacy requests across any HGWorks Studio title, email <a href="mailto:happygames1688@gmail.com">happygames1688@gmail.com</a>.</p>
     </section>
 
     <section class="card" data-lang-section="zh">
       <h2>联系工作室</h2>
-      <p>如遇游戏问题、订单恢复、合作咨询或隐私相关请求，请发送邮件至 <a href="mailto:happygames1688@gmail.com">happygames1688@gmail.com</a>。</p>
+      <p>如遇游戏问题、订单恢复、<strong>hgEngine</strong> 技术交流或隐私相关请求，请发送邮件至 <a href="mailto:happygames1688@gmail.com">happygames1688@gmail.com</a>。</p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <span>&copy; 2026 HGWorks Studio. All rights reserved.</span>
+    <span>&copy; 2026 HGWorks Studio · Powered by <strong>hgEngine</strong></span>
     <div class="footer-links">
+      <a href="#engine" data-lang-section="en">hgEngine</a>
+      <a href="#zh-engine" data-lang-section="zh">自研引擎</a>
       <a href="./turbocraft/"><span data-lang-section="en">Turbo Craft</span><span data-lang-section="zh">手搓车神 · Turbo Craft</span></a>
       <a href="./turbocraft/privacy/"><span data-lang-section="en">Privacy Policy</span><span data-lang-section="zh">隐私政策</span></a>
       <a href="./turbocraft/support/"><span data-lang-section="en">Support</span><span data-lang-section="zh">玩家支持</span></a>
