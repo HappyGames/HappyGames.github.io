@@ -122,7 +122,7 @@
       <div class="tag-row" aria-label="Supported target platforms">
         <span class="tag">iOS (Metal)</span>
         <span class="tag">Android (OpenGL ES · 16 KB ARM64)</span>
-        <span class="tag">WeChat MiniGame (WASM / WebGL)</span>
+        <span class="tag">WeChat MiniGame (WASM / Metal &amp; WebGL)</span>
         <span class="tag">WebGL</span>
         <span class="tag">macOS (Metal)</span>
         <span class="tag">Windows</span>
@@ -132,7 +132,7 @@
       <div class="feature-grid">
         <article class="feature-tile">
           <h3>Multi-Backend RHI &amp; Frame Graph</h3>
-          <p>A backend-neutral rendering abstraction (<code>hg::rhi</code> / <code>hg::render</code>) driving native <strong>Apple Metal</strong>, <strong>OpenGL ES</strong>, Desktop OpenGL, and <strong>WebGL</strong> from unified render queues, paired with our in-house <code>hgshaderc</code> cross-compiler.</p>
+          <p>A backend-neutral rendering abstraction (<code>hg::rhi</code> / <code>hg::render</code>) driving native <strong>Apple Metal</strong> (iOS, macOS &amp; WeChat MiniGame), <strong>OpenGL ES</strong>, Desktop OpenGL, and <strong>WebGL</strong> from unified render queues, paired with our in-house <code>hgshaderc</code> cross-compiler.</p>
         </article>
         <article class="feature-tile">
           <h3>High-Throughput 3D &amp; Voxel Pipeline</h3>
@@ -175,7 +175,7 @@
             <tr>
               <td><strong>Graphics &amp; RHI</strong></td>
               <td><code>hg::rhi</code> · <code>hg::render</code></td>
-              <td>Metal / OpenGL ES / WebGL device backends, frame recording, 2D/3D render queues, RTT framebuffers, materials, and <code>hgshaderc</code>.</td>
+              <td>Metal (iOS / macOS / WeChat MiniGame), OpenGL ES, and WebGL device backends, frame recording, 2D/3D render queues, RTT framebuffers, materials, and <code>hgshaderc</code>.</td>
             </tr>
             <tr>
               <td><strong>3D Engine</strong></td>
@@ -218,7 +218,7 @@
       <div class="tag-row" aria-label="支持的目标平台">
         <span class="tag">iOS（Metal）</span>
         <span class="tag">Android（OpenGL ES · 16 KB ARM64）</span>
-        <span class="tag">微信小游戏（WASM / WebGL）</span>
+        <span class="tag">微信小游戏（WASM / Metal &amp; WebGL）</span>
         <span class="tag">WebGL</span>
         <span class="tag">macOS（Metal）</span>
         <span class="tag">Windows</span>
@@ -228,7 +228,7 @@
       <div class="feature-grid">
         <article class="feature-tile">
           <h3>多后端 RHI 与统一帧渲染管线</h3>
-          <p>基于后端无关的图形抽象层（<code>hg::rhi</code> / <code>hg::render</code>），一套渲染队列原生驱动 <strong>Apple Metal</strong>、<strong>OpenGL ES</strong>、桌面 OpenGL 与 <strong>WebGL</strong>，配合自研 <code>hgshaderc</code> 离线着色器交叉编译。</p>
+          <p>基于后端无关的图形抽象层（<code>hg::rhi</code> / <code>hg::render</code>），一套渲染队列原生驱动 <strong>Apple Metal</strong>（iOS、macOS 及微信小游戏）、<strong>OpenGL ES</strong>、桌面 OpenGL 与 <strong>WebGL</strong>，配合自研 <code>hgshaderc</code> 离线着色器交叉编译。</p>
         </article>
         <article class="feature-tile">
           <h3>高性能 3D 与单批次体素管线</h3>
@@ -271,7 +271,7 @@
             <tr>
               <td><strong>图形与 RHI 层</strong></td>
               <td><code>hg::rhi</code> · <code>hg::render</code></td>
-              <td>Metal / OpenGL ES / WebGL 渲染后端、帧录制与 2D/3D 队列、离屏渲染（RTT）、材质系统与 <code>hgshaderc</code>。</td>
+              <td>Metal（iOS / macOS / 微信小游戏）、OpenGL ES 与 WebGL 渲染后端、帧录制与 2D/3D 队列、离屏渲染（RTT）、材质系统与 <code>hgshaderc</code>。</td>
             </tr>
             <tr>
               <td><strong>3D 引擎层</strong></td>
