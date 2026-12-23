@@ -43,8 +43,12 @@
 
   applyLang(detectInitialLang(), false);
 
-  if (window.location.hash === '#deletion' && root.getAttribute('data-lang') === 'zh') {
-    var zhDel = document.getElementById('zh-deletion');
-    if (zhDel) zhDel.scrollIntoView();
+  if (root.getAttribute('data-lang') === 'zh' && window.location.hash) {
+    var zhMap = { '#deletion': 'zh-deletion', '#engine': 'zh-engine', '#games': 'zh-games' };
+    var targetId = zhMap[window.location.hash];
+    if (targetId) {
+      var el = document.getElementById(targetId);
+      if (el) el.scrollIntoView();
+    }
   }
 })();
