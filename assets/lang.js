@@ -21,6 +21,10 @@
     var normalized = lang === 'zh' ? 'zh' : 'en';
     root.setAttribute('data-lang', normalized);
     root.setAttribute('lang', normalized === 'zh' ? 'zh-CN' : 'en');
+    var nextTitle = root.getAttribute(normalized === 'zh' ? 'data-title-zh' : 'data-title-en');
+    if (nextTitle) {
+      document.title = nextTitle;
+    }
     buttons.forEach(function (btn) {
       btn.setAttribute('aria-pressed', btn.getAttribute('data-set-lang') === normalized ? 'true' : 'false');
     });
