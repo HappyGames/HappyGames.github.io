@@ -470,6 +470,88 @@ tr:last-child td {
   filter: brightness(1.06);
 }
 
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.game-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.game-card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+}
+
+.game-card-head img {
+  width: 68px;
+  height: 68px;
+  border-radius: 16px;
+  border: 2px solid var(--border);
+  flex-shrink: 0;
+  display: block;
+}
+
+.game-card-meta {
+  min-width: 0;
+}
+
+.game-card-title {
+  margin: 0 0 0.2rem;
+  font-size: 1.18rem;
+  line-height: 1.25;
+}
+
+.game-card-id {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.game-card-desc {
+  margin: 0;
+  font-size: 0.93rem;
+  color: var(--ink-muted);
+}
+
+.game-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.game-card-links .btn {
+  padding: 0.5rem 0.9rem;
+  font-size: 0.86rem;
+}
+
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #00d4ff 0%, #0077ff 100%);
+  color: #0b1533;
+  font-weight: 900;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+  flex-shrink: 0;
+}
+
 details {
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
