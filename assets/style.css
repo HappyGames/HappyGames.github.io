@@ -375,6 +375,12 @@ code {
   border: 1px solid var(--border);
 }
 
+.site-header code {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+}
+
 .callout {
   background: var(--warn-bg);
   border: 1px solid var(--warn-border);
