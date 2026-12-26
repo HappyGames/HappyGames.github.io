@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HGWorks Studio — Mobile Games &amp; hgEngine</title>
-  <meta name="description" content="Official hub for HGWorks Studio mobile games and hgEngine, our 100% proprietary cross-platform C++ 2D/3D game engine.">
+  <meta name="description" content="Official hub for HGWorks Studio mobile games and hgEngine v5, our 100% proprietary modern C++17 cross-platform 2D/3D game engine.">
   <meta name="theme-color" content="#16204a">
   <link rel="icon" type="image/png" href="./assets/hgengine-icon.png">
   <link rel="stylesheet" href="./assets/style.css">
@@ -40,20 +40,20 @@
 
       <div data-lang-section="en">
         <h1 class="hero-title">HGWorks Studio</h1>
-        <p class="hero-lead">Independent mobile game studio powered by <strong>hgEngine</strong> — our 100% proprietary C++ 2D/3D cross-platform game engine built for 60 FPS arcade action, compact builds, and seamless multi-platform publishing.</p>
+        <p class="hero-lead">Independent mobile game studio powered by <strong>hgEngine v5</strong> — our 100% proprietary modern C++17 2D/3D cross-platform game engine built for 60 FPS arcade action, compact builds, and seamless multi-platform publishing.</p>
         <div class="meta-pills">
-          <span class="pill">100% In-House C++ Engine</span>
-          <span class="pill">Metal · OpenGL ES · WebGL</span>
+          <span class="pill">100% In-House C++17 Engine</span>
+          <span class="pill">Metal · Vulkan · OpenGL ES · WebGL</span>
           <span class="pill">iOS · Android · MiniGames · Desktop</span>
         </div>
       </div>
 
       <div data-lang-section="zh">
         <h1 class="hero-title">HGWorks Studio</h1>
-        <p class="hero-lead">专注打造明快爽快的 3D 街机与休闲手游，全线作品均基于全自研跨平台 C++ 2D/3D 游戏引擎 <strong>hgEngine</strong> 构建，兼顾 60 FPS 流畅体验、超轻量包体与多端一体化发行。</p>
+        <p class="hero-lead">专注打造明快爽快的 3D 街机与休闲手游，全线作品均基于全自研现代 C++17 跨平台 2D/3D 游戏引擎 <strong>hgEngine v5</strong> 构建，兼顾 60 FPS 流畅体验、超轻量包体与多端一体化发行。</p>
         <div class="meta-pills">
-          <span class="pill">全自研 C++ 2D/3D 引擎</span>
-          <span class="pill">Metal · OpenGL ES · WebGL</span>
+          <span class="pill">全自研 C++17 2D/3D 引擎</span>
+          <span class="pill">Metal · Vulkan · OpenGL ES · WebGL</span>
           <span class="pill">iOS · Android · 微信小游戏 · 桌面端</span>
         </div>
       </div>
@@ -108,94 +108,94 @@
 
     <!-- ==================== PROPRIETARY ENGINE (ENGLISH) ==================== -->
     <section id="engine" class="card" data-lang-section="en">
-      <h2>Our Proprietary Engine — hgEngine</h2>
+      <h2>Our Proprietary Engine — hgEngine v5</h2>
       <div class="engine-banner">
         <img src="./assets/hgengine-icon.png" alt="hgEngine logo" width="68" height="68">
         <div class="engine-banner-body">
-          <h3 class="engine-banner-title"><span class="engine-accent">hg</span>Engine · Fully In-House 2D/3D Game Engine</h3>
-          <p class="engine-banner-sub">Engineered completely in-house in modern C++ with zero third-party engine runtime dependencies — giving us full control over rendering performance, binary size, and platform compliance.</p>
+          <h3 class="engine-banner-title"><span class="engine-accent">hg</span>Engine v5 · Modern Modular C++17 2D/3D Game Engine</h3>
+          <p class="engine-banner-sub">Re-architected from the ground up in clean, Cocos-free C++17 with a unified ECS World, declarative RenderGraph, multi-backend RHI (Metal / Vulkan / GLES / WebGL), and native desktop tooling — giving us 100% control over performance, footprint, and platform compliance.</p>
         </div>
       </div>
 
-      <p><strong>hgEngine</strong> is HGWorks Studio's unified 2D and 3D runtime and toolchain, built from first principles for fast iteration and production-grade mobile performance. Every subsystem—from the GPU hardware abstraction layer and shader compiler to the declarative UI engine, voxel mesh baker, cloud storage sync, and visual desktop editor—is authored and maintained in-house.</p>
+      <p><strong>hgEngine v5</strong> is HGWorks Studio's next-generation 2D and 3D runtime and toolchain, organized into 6 clean architectural layers from Core Math and Platform VFS up through Graphics RHI, Physics, Audio/Cloud Services, ECS World, Data-Driven HGUI, and the Application/Scene host. Every subsystem is engineered for predictable 60 FPS mobile &amp; mini-game frame times, ultra-compact package size, and fast cross-platform iteration.</p>
 
       <div class="tag-row" aria-label="Supported target platforms">
         <span class="tag">iOS (Metal)</span>
-        <span class="tag">Android (OpenGL ES · 16 KB ARM64)</span>
-        <span class="tag">WeChat MiniGame (WASM / Metal &amp; WebGL)</span>
-        <span class="tag">WebGL</span>
-        <span class="tag">macOS (Metal)</span>
-        <span class="tag">Windows</span>
+        <span class="tag">Android (Vulkan 1.1+ &amp; GLES 3 · 16 KB ARM64)</span>
+        <span class="tag">WeChat MiniGame (WASM / WxMetal &amp; WebGL2)</span>
+        <span class="tag">WebGL 2</span>
+        <span class="tag">macOS (Metal &amp; OpenGL)</span>
+        <span class="tag">Windows &amp; Linux</span>
         <span class="tag">HarmonyOS (OHOS)</span>
       </div>
 
       <div class="feature-grid">
         <article class="feature-tile">
-          <h3>Multi-Backend RHI &amp; Frame Graph</h3>
-          <p>A backend-neutral rendering abstraction (<code>hg::rhi</code> / <code>hg::render</code>) driving native <strong>Apple Metal</strong> (iOS, macOS &amp; WeChat MiniGame), <strong>OpenGL ES</strong>, Desktop OpenGL, and <strong>WebGL</strong> from unified render queues, paired with our in-house <code>hgshaderc</code> cross-compiler.</p>
+          <h3>Multi-Backend RHI &amp; Declarative RenderGraph</h3>
+          <p>A unified RHI (<code>hg::render</code>) driving native <strong>Apple Metal</strong> (iOS, macOS &amp; WeChat WxMetal), mobile-first TBDR <strong>Vulkan 1.1+</strong> (with narrow pipeline barriers, persistent <code>VkPipelineCache</code>, and automatic SwiftShader→GLES fallback), <strong>OpenGL 3.3 / GLES 3.0</strong>, and <strong>WebGL 2</strong>, powered by a DAG <code>RenderGraph</code>, pluggable features, GPU auto-instancing, and our offline <code>hgshaderc</code> compiler.</p>
         </article>
         <article class="feature-tile">
-          <h3>High-Throughput 3D &amp; Voxel Pipeline</h3>
-          <p><code>hg::engine3d</code> combines a lightweight 3D scene graph, skeletal &amp; node animation, 3D physics, and particle systems with single-batch vertex-color voxel baking (<code>BoxModel</code>) for crisp 60 FPS worlds with minimal draw calls.</p>
+          <h3>Unified ECS World, Scene &amp; Voxel Pipeline</h3>
+          <p>Zero-RTTI ECS <code>World</code>, <code>GameObject</code>, and phased <code>IWorldSystem</code> orchestration hosted cleanly by <code>Application</code> and <code>SceneManager</code>, paired with skeletal animation, 3D particles, and single-batch vertex-color voxel baking (<code>BoxModel</code>) for crisp 60 FPS worlds in just a handful of draw calls.</p>
         </article>
         <article class="feature-tile">
-          <h3>HGUI Declarative UI &amp; Vector Shapes</h3>
-          <p>Data-driven <code>.ui</code> layouts with responsive anchor/stretch scaling across every phone and tablet aspect ratio, procedural vector <code>ShapeBuilder</code> UI rendering, and multi-script FreeType localization without atlas bloat.</p>
+          <h3>Box2D v3, Jolt 3D Physics &amp; Float32 Audio</h3>
+          <p>Independently toggleable <strong>Box2D v3</strong> (2D) and <strong>Jolt Physics v5</strong> (3D) modules with high-level <code>Body</code>/<code>Joint</code>/<code>TriggerZone</code>/<code>CharacterController</code> APIs and 32-layer collision matrices, alongside a click-free float32 <code>AudioService</code> (<code>miniaudio</code> / OHAudio / WebAudio / WeChat) with 5 buses, BGM crossfade, 3D spatial panning, and system phone-call ducking.</p>
         </article>
         <article class="feature-tile">
-          <h3>Compile-Time Isolated Platform Modules</h3>
-          <p>Dedicated <code>hg::storage</code> and <code>hg::commerce</code> modules compile exactly one platform backend per target: atomic local saves with conflict-free cloud merge (iCloud / Play Games / WeChat Cloud), StoreKit / Play Billing IAP, and AdMob + UMP/ATT consent.</p>
+          <h3>HGUI Declarative UI &amp; Vector ShapeSurface</h3>
+          <p>Data-driven <code>hgui-1</code> (YAML / XML / binary) layouts via <code>UISystem</code> and OOP <code>UIWidgets</code> with safe-area &amp; notch/capsule awareness, resolution-independent vector <code>ShapeCanvas</code> / <code>ShapeSurface</code> drawing, and multi-script FreeType + BMFont text rendering.</p>
         </article>
         <article class="feature-tile">
-          <h3>Ultra-Compact Package Footprint</h3>
-          <p>Designed for instant downloads and strict mini-game budgets: zero bloated third-party runtimes, selective shader allowlists, per-platform resource pruning, and deterministic static CMake builds.</p>
+          <h3>Platform-Isolated Services &amp; Compact Footprint</h3>
+          <p>Strict single-backend compilation per target for <code>hg::platform</code>, <code>hg::storage</code> (atomic local KV/Slots + conflict-free iCloud / Play Games / WeChat Cloud merge), and <code>hg::commerce</code> (StoreKit / Play Billing / AdMob + UMP/ATT), keeping native apps and WeChat MiniGame packages lean and compliant.</p>
         </article>
         <article class="feature-tile">
-          <h3>hgEditor &amp; Automated Asset Pipelines</h3>
-          <p>Backed by our native desktop <strong>hgEditor</strong> (UI, 3D Scene, Particle, and Data inspectors) alongside automated Excel-to-binary config compilers (<code>CfgByteBuf</code>), localization pipelines, and one-command cross-platform build scripts.</p>
+          <h3>hgEditor, Recast NavMesh &amp; Automated Pipelines</h3>
+          <p>Paired with our native ImGui + GLFW <strong>hgEditor</strong> (isolated Edit/Play runtimes, live <code>.ui</code> / Scene / Effect inspection), Recast/Detour 3D NavMesh, Behavior Trees, YAML Cine/Dialogue timelines, binary config tables (<code>CfgByteBuf</code>), and one-command cross-platform build scripts.</p>
         </article>
       </div>
 
-      <h3>Modular Architecture</h3>
+      <h3>6-Layer Modular Architecture</h3>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>Layer</th>
-              <th>Module</th>
+              <th>Modules</th>
               <th>Core Responsibilities</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>Foundation</strong></td>
-              <td><code>hg::core</code> · <code>hg::platform</code></td>
-              <td>Math, memory &amp; logging utilities, networking, native windowing, input, and platform lifecycle across mobile, desktop, and web.</td>
+              <td><strong>0 · Core</strong></td>
+              <td><code>hg::math</code> · <code>hg::foundation</code> · <code>hg::network</code></td>
+              <td>Right-handed Y-up 3D &amp; 2D math, EventBus, HandlePool, TimerWheel, TypeRegistry, YAML/logging, and cross-platform HTTP/WebSocket/Downloader networking.</td>
             </tr>
             <tr>
-              <td><strong>Graphics &amp; RHI</strong></td>
-              <td><code>hg::rhi</code> · <code>hg::render</code></td>
-              <td>Metal (iOS / macOS / WeChat MiniGame), OpenGL ES, and WebGL device backends, frame recording, 2D/3D render queues, RTT framebuffers, materials, and <code>hgshaderc</code>.</td>
+              <td><strong>1 · Platform</strong></td>
+              <td><code>hg::platform</code></td>
+              <td>Thread-safe <code>VFS</code> and strict per-OS backends (iOS, Android, macOS, Windows, Linux, OHOS, WebGL, WeChat) covering windowing, input, IME, WebView, dialogs, and gamepads.</td>
             </tr>
             <tr>
-              <td><strong>3D Engine</strong></td>
-              <td><code>hg::engine3d</code> · <code>hg::scene</code></td>
-              <td>3D scene graph, mesh &amp; skeletal animation, 3D rigid-body physics, 3D billboard/mesh particles, and batched voxel geometry.</td>
+              <td><strong>2 · Graphics &amp; RHI</strong></td>
+              <td><code>hg::render</code> · <code>hg::particle_core</code></td>
+              <td>Metal, Vulkan 1.1+, OpenGL/GLES/WebGL2, and WeChat WxMetal backends; DAG <code>RenderGraph</code>, <code>RhiRenderExecutor</code>, GPU auto-instancing, 2D batching, FreeType/BMFont text, and <code>hgshaderc</code>.</td>
             </tr>
             <tr>
-              <td><strong>2D &amp; HGUI</strong></td>
-              <td><code>hg::engine2d</code> · <code>hg::ui</code></td>
-              <td>2D scene graph, declarative <code>.ui</code> layout loader, procedural vector shape canvas, font rendering, and cross-platform audio.</td>
+              <td><strong>3 · Assets, Physics &amp; Services</strong></td>
+              <td><code>hg::assets</code> · <code>hg::physics2d</code> · <code>hg::physics3d</code> · <code>hg::audio</code> · <code>hg::storage</code> · <code>hg::commerce</code></td>
+              <td><code>AssetManager</code>, <code>BoxModel</code> voxel baker, skeletal animation, Box2D v3 (2D), Jolt Physics v5 (3D), float32 <code>AudioService</code>, atomic local + cloud storage, and IAP/ads compliance.</td>
             </tr>
             <tr>
-              <td><strong>Gameplay &amp; Data</strong></td>
-              <td><code>hg::gameplay</code> · <code>hg::cfg</code></td>
-              <td>Navigation, AI, 2D physics, optional Lua scripting, and strongly-typed zero-overhead binary configuration tables.</td>
+              <td><strong>4 · World, UI &amp; Gameplay</strong></td>
+              <td><code>hg::world</code> · <code>hg::ui</code> · <code>hg::gameplay</code></td>
+              <td>Zero-RTTI ECS <code>World</code> + <code>GameObject</code> + <code>IWorldSystem</code>, data-driven <code>UISystem</code> + <code>UIWidgets</code> + <code>ShapeCanvas</code>, Recast/Detour NavMesh, TileMap, Behavior Trees, Cine, and Dialogue.</td>
             </tr>
             <tr>
-              <td><strong>Live Services</strong></td>
-              <td><code>hg::storage</code> · <code>hg::commerce</code></td>
-              <td>Atomic local KV/slot persistence, declarative cloud-save merge, serverless IAP &amp; restore, rewarded/interstitial ads, and GDPR/ATT hooks.</td>
+              <td><strong>5 · Runtime</strong></td>
+              <td><code>hg::runtime</code> (<code>hg::engine</code>)</td>
+              <td><code>Application</code> host, <code>GameContext</code> RAII ambient services, <code>Scene</code> / <code>SceneManager</code> stack with scoped resource cleanup, and pluggable <code>ScriptHost</code> seam.</td>
             </tr>
           </tbody>
         </table>
@@ -204,55 +204,55 @@
 
     <!-- ==================== PROPRIETARY ENGINE (CHINESE) ==================== -->
     <section id="zh-engine" class="card" data-lang-section="zh">
-      <h2>全自研游戏引擎 — hgEngine</h2>
+      <h2>全自研游戏引擎 — hgEngine v5</h2>
       <div class="engine-banner">
         <img src="./assets/hgengine-icon.png" alt="hgEngine 品牌图标" width="68" height="68">
         <div class="engine-banner-body">
-          <h3 class="engine-banner-title"><span class="engine-accent">hg</span>Engine · 完全自主研发的跨平台 2D/3D 游戏引擎</h3>
-          <p class="engine-banner-sub">基于现代 C++ 从底层自主打造，无第三方商业引擎黑盒依赖——让我们对渲染性能、安装包体积、启动速度与各平台合规细节拥有 100% 掌控力。</p>
+          <h3 class="engine-banner-title"><span class="engine-accent">hg</span>Engine v5 · 现代模块化 C++17 跨平台 2D/3D 游戏引擎</h3>
+          <p class="engine-banner-sub">采用纯现代 C++17 彻底重构，零历史包袱与第三方商业引擎黑盒依赖——集统一 ECS 世界、声明式 RenderGraph、Metal / Vulkan / GLES / WebGL 多后端 RHI 与原生编辑器于一体，实现性能、包体与多端合规的 100% 自主掌控。</p>
         </div>
       </div>
 
-      <p><strong>hgEngine</strong> 是 HGWorks Studio 自主设计并持续迭代的一体化 2D/3D 游戏运行时与工具链。从底层图形硬件抽象层（RHI）、跨平台着色器编译器、数据驱动 UI 框架、单批次体素烘焙管线，到跨端云存档、商业化隔离模块与桌面可视化编辑器，全部核心子系统均由团队自研维护。</p>
+      <p><strong>hgEngine v5</strong> 是 HGWorks Studio 全新代际的一体化 2D/3D 游戏运行时与工具链，自底向上划分为 6 个清晰解耦的架构层级，覆盖基础数学与线程安全 VFS、多后端图形 RHI、双物理与高保真音频、云档与商业化服务、ECS 统一世界与数据驱动 HGUI，以及轻量级 <code>Application</code> / <code>Scene</code> 宿主框架。</p>
 
       <div class="tag-row" aria-label="支持的目标平台">
         <span class="tag">iOS（Metal）</span>
-        <span class="tag">Android（OpenGL ES · 16 KB ARM64）</span>
-        <span class="tag">微信小游戏（WASM / Metal &amp; WebGL）</span>
-        <span class="tag">WebGL</span>
-        <span class="tag">macOS（Metal）</span>
-        <span class="tag">Windows</span>
+        <span class="tag">Android（Vulkan 1.1+ &amp; GLES 3 · 16 KB ARM64）</span>
+        <span class="tag">微信小游戏（WASM / WxMetal &amp; WebGL2）</span>
+        <span class="tag">WebGL 2</span>
+        <span class="tag">macOS（Metal &amp; OpenGL）</span>
+        <span class="tag">Windows &amp; Linux</span>
         <span class="tag">HarmonyOS（鸿蒙）</span>
       </div>
 
       <div class="feature-grid">
         <article class="feature-tile">
-          <h3>多后端 RHI 与统一帧渲染管线</h3>
-          <p>基于后端无关的图形抽象层（<code>hg::rhi</code> / <code>hg::render</code>），一套渲染队列原生驱动 <strong>Apple Metal</strong>（iOS、macOS 及微信小游戏）、<strong>OpenGL ES</strong>、桌面 OpenGL 与 <strong>WebGL</strong>，配合自研 <code>hgshaderc</code> 离线着色器交叉编译。</p>
+          <h3>多后端 RHI 与声明式 RenderGraph</h3>
+          <p>统一图形层（<code>hg::render</code>）原生驱动 <strong>Apple Metal</strong>（iOS / macOS / 微信 WxMetal）、面向移动 TBDR 优化的 <strong>Vulkan 1.1+</strong>（窄屏障、持久化管线缓存、SwiftShader 自动回退 GLES）、<strong>OpenGL 3.3 / GLES 3.0</strong> 与 <strong>WebGL 2</strong>；支持 DAG <code>RenderGraph</code> 可插拔特性、GPU 自动合批实例化与 <code>hgshaderc</code> 离线交叉编译。</p>
         </article>
         <article class="feature-tile">
-          <h3>高性能 3D 与单批次体素管线</h3>
-          <p><code>hg::engine3d</code> 完整集成 3D 场景图、骨骼与节点动画、3D 物理与 3D 粒子系统，并内置静态顶点色体素烘焙器（<code>BoxModel</code>），以极低 Draw Call 与零贴图膨胀实现 60 FPS 精致 3D 画面。</p>
+          <h3>统一 ECS 世界、场景管理与体素管线</h3>
+          <p>基于零 RTTI 的 ECS <code>World</code>、<code>GameObject</code> 与分阶段 <code>IWorldSystem</code>，配合 <code>Application</code> / <code>SceneManager</code> 作用域自动回收；内置骨骼动画、3D 粒子与单批次顶点色体素烘焙（<code>BoxModel</code>），以极少 Draw Call 稳定输出 60 FPS 3D 画面。</p>
         </article>
         <article class="feature-tile">
-          <h3>HGUI 数据驱动 UI 与程序化矢量绘制</h3>
-          <p>采用声明式 <code>.ui</code> 布局文档实现全比例自适应锚点排版，结合原生矢量 <code>ShapeBuilder</code> 界面绘制与多语种 FreeType 自动限宽排版，兼顾清晰度与极低内存占用。</p>
+          <h3>Box2D v3 / Jolt 3D 物理与 Float32 音频</h3>
+          <p>可独立开关的 <strong>Box2D v3</strong>（2D）与 <strong>Jolt Physics v5</strong>（3D）模块，提供高层 <code>Body</code> / 约束 / 触发区 / 角色控制器与 32 层碰撞矩阵；全新 float32 混音 <code>AudioService</code>（<code>miniaudio</code> / OHAudio / WebAudio / 微信音频）支持 5 路总线、BGM 平滑淡入淡出、3D 空间衰减与来电闪避恢复。</p>
         </article>
         <article class="feature-tile">
-          <h3>编译期平台隔离的存储与商业化模块</h3>
-          <p>独立的 <code>hg::storage</code> 与 <code>hg::commerce</code> 模块按目标平台单后端编译：支持原子本地存档与无冲突云合并（iCloud / Play Games / 微信云），无缝对接 StoreKit、Play Billing 与 AdMob（含 UMP/ATT 授权）。</p>
+          <h3>HGUI 数据驱动 UI 与矢量 ShapeSurface</h3>
+          <p>由 <code>UISystem</code> 与面向对象 <code>UIWidgets</code> 驱动声明式 <code>hgui-1</code>（YAML / XML / 二进制）界面，原生适配安全区与刘海/胶囊避让，结合高清程序化矢量 <code>ShapeCanvas</code> 与 FreeType / BMFont 多语种排版。</p>
         </article>
         <article class="feature-tile">
-          <h3>极致轻量包体与小游戏深度优化</h3>
-          <p>面向移动首发与严苛小游戏首包限制深度裁剪：无冗余运行库、支持着色器白名单按需打包、分平台资源排除清单与确定性 CMake 静态构建。</p>
+          <h3>编译期平台隔离服务与极致轻量包体</h3>
+          <p><code>hg::platform</code>、<code>hg::storage</code>（原子本地 KV/槽位 + iCloud / Play Games / 微信云无冲突合并）与 <code>hg::commerce</code>（StoreKit / Play Billing / AdMob + UMP/ATT）均按目标平台单后端隔离编译，包体精简、零冲突。</p>
         </article>
         <article class="feature-tile">
-          <h3>hgEditor 编辑器与自动化数据管线</h3>
-          <p>配套原生桌面编辑器 <strong>hgEditor</strong>（支持 UI、3D 场景、粒子与配置实时检视），以及自动化 Excel 转二进制配置表管线（<code>CfgByteBuf</code>）、多语言同步脚本与一键跨端构建工具。</p>
+          <h3>hgEditor 编辑器、寻路导航与自动化管线</h3>
+          <p>配套原生 ImGui + GLFW 桌面编辑器 <strong>hgEditor</strong>（Edit/Play 隔离运行时，支持 <code>.ui</code>、场景与特效实时预览），内置 Recast/Detour 3D NavMesh 寻路、行为树、YAML 剧情/过场动画、二进制配置表与一键跨端构建脚本。</p>
         </article>
       </div>
 
-      <h3>核心模块架构</h3>
+      <h3>六层模块化架构</h3>
       <div class="table-wrap">
         <table>
           <thead>
@@ -264,34 +264,34 @@
           </thead>
           <tbody>
             <tr>
-              <td><strong>基础与平台层</strong></td>
-              <td><code>hg::core</code> · <code>hg::platform</code></td>
-              <td>数学库、基础工具、日志与网络通信、跨移动端/桌面端/Web 的窗口与输入生命周期管理。</td>
+              <td><strong>0 · 核心层</strong></td>
+              <td><code>hg::math</code> · <code>hg::foundation</code> · <code>hg::network</code></td>
+              <td>右手 Y-up 3D 与标准 2D 数学库、EventBus、HandlePool、TimerWheel、TypeRegistry、日志/YAML 及跨端 HTTP/WebSocket/下载网络层。</td>
             </tr>
             <tr>
-              <td><strong>图形与 RHI 层</strong></td>
-              <td><code>hg::rhi</code> · <code>hg::render</code></td>
-              <td>Metal（iOS / macOS / 微信小游戏）、OpenGL ES 与 WebGL 渲染后端、帧录制与 2D/3D 队列、离屏渲染（RTT）、材质系统与 <code>hgshaderc</code>。</td>
+              <td><strong>1 · 平台层</strong></td>
+              <td><code>hg::platform</code></td>
+              <td>线程安全 <code>VFS</code> 与 8 套单后端平台实现（iOS / Android / macOS / Windows / Linux / OHOS / WebGL / 微信小游戏），统一窗口、输入、IME、WebView、弹窗与手柄。</td>
             </tr>
             <tr>
-              <td><strong>3D 引擎层</strong></td>
-              <td><code>hg::engine3d</code> · <code>hg::scene</code></td>
-              <td>3D 场景图、网格与骨骼动画、3D 刚体物理、3D 粒子发射器以及单批次合并体素网格管线。</td>
+              <td><strong>2 · 图形与 RHI 层</strong></td>
+              <td><code>hg::render</code> · <code>hg::particle_core</code></td>
+              <td>Metal、Vulkan 1.1+、OpenGL/GLES/WebGL2 与微信 WxMetal 后端；声明式 <code>RenderGraph</code>、<code>RhiRenderExecutor</code>、GPU 自动实例化、2D 合批、字体排版与 <code>hgshaderc</code>。</td>
             </tr>
             <tr>
-              <td><strong>2D 与 HGUI 层</strong></td>
-              <td><code>hg::engine2d</code> · <code>hg::ui</code></td>
-              <td>2D 场景图、声明式 <code>.ui</code> 布局加载器、矢量 <code>ShapeBuilder</code> 画布、字体排版与跨平台音频引擎。</td>
+              <td><strong>3 · 资源、物理与服务层</strong></td>
+              <td><code>hg::assets</code> · <code>hg::physics2d</code> · <code>hg::physics3d</code> · <code>hg::audio</code> · <code>hg::storage</code> · <code>hg::commerce</code></td>
+              <td><code>AssetManager</code>、<code>BoxModel</code> 体素烘焙、骨骼动画、Box2D v3（2D）、Jolt Physics v5（3D）、float32 <code>AudioService</code>、原子本地与云存档及内购广告合规。</td>
             </tr>
             <tr>
-              <td><strong>玩法与配置层</strong></td>
-              <td><code>hg::gameplay</code> · <code>hg::cfg</code></td>
-              <td>寻路导航、AI、2D 物理、可选 Lua 脚本扩展以及强类型零开销二进制配置表运行时。</td>
+              <td><strong>4 · 世界、UI 与玩法层</strong></td>
+              <td><code>hg::world</code> · <code>hg::ui</code> · <code>hg::gameplay</code></td>
+              <td>零 RTTI ECS <code>World</code> + <code>GameObject</code> + <code>IWorldSystem</code>、数据驱动 <code>UISystem</code> + <code>UIWidgets</code> + <code>ShapeCanvas</code>、Recast/Detour 寻路、TileMap、行为树、过场与对话系统。</td>
             </tr>
             <tr>
-              <td><strong>云档与商业化层</strong></td>
-              <td><code>hg::storage</code> · <code>hg::commerce</code></td>
-              <td>原子本地 KV/槽位存档、声明式多端云合并、无服务器内购与恢复购买、激励/插屏广告及 GDPR/ATT 合规。</td>
+              <td><strong>5 · 运行时宿主层</strong></td>
+              <td><code>hg::runtime</code>（<code>hg::engine</code>）</td>
+              <td>可直接继承的 <code>Application</code>、<code>GameContext</code> 全局上下文服务、支持作用域自动清理的 <code>Scene</code> / <code>SceneManager</code> 栈与可扩展 <code>ScriptHost</code> 脚本接入层。</td>
             </tr>
           </tbody>
         </table>
@@ -311,7 +311,7 @@
   </main>
 
   <footer class="site-footer">
-    <span>&copy; 2026 HGWorks Studio · Powered by <strong>hgEngine</strong></span>
+    <span>&copy; 2026 HGWorks Studio · Powered by <strong>hgEngine v5</strong></span>
     <div class="footer-links">
       <a href="#engine" data-lang-section="en">hgEngine</a>
       <a href="#zh-engine" data-lang-section="zh">自研引擎</a>

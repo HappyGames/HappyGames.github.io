@@ -1,6 +1,6 @@
 # HGWorks Studio — Multi-Game GitHub Pages & Store Compliance Guide
 
-本目录 (`Samples/FatalRace/docs/`) 对应公开仓库 **`https://github.com/HappyGames/HappyGames.github.io`**，采用**工作室总站 + 按游戏分子目录**结构，一套站点即可服务 `Turbo Craft` 以及未来所有新上架游戏，并全站共用根域名下的 `app-ads.txt`。
+本仓库（工作区路径 `Marketing/Website/HappyGames.github.io/`）对应公开站点 **`https://github.com/HappyGames/HappyGames.github.io`**（`https://happygames.github.io/`），采用**工作室总站（HGWorks Studio & hgEngine v5）+ 按游戏分子目录**结构，一套站点即可服务 `Turbo Craft` 以及未来所有新上架游戏，并全站共用根域名下的 `app-ads.txt`。
 
 ## 1. 线上 URL 与商店后台填写对照
 
