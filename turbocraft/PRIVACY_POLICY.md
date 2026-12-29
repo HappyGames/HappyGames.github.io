@@ -3,7 +3,8 @@
 **Developer:** HGWorks Studio  
 **App Name:** Turbo Craft (`手搓车神` / `ターボクラフト` / `터보 크래프트`)  
 **Package / Bundle ID:** `com.hgworks.race`  
-**Effective Date / Last Updated:** December 23, 2026  
+**Effective Date:** December 23, 2026  
+**Last Updated:** December 29, 2026  
 **Contact Email:** `happygames1688@gmail.com`
 
 ---
@@ -16,9 +17,11 @@ HGWorks Studio ("we", "us", or "our") respects your privacy. **Turbo Craft** (`c
 ### 2. Information Collected & Processed
 - **Local Game Save & Settings (On-Device Only):** Unlocked cars and drivers, 8-slot workshop builds, coins, tuning chips, stage/drift high scores, sound/vibration/control preferences, and selected display language are stored locally on your device.
 - **Optional Cloud Save:** When signed into **Google Play Games Services** (Android) or **Apple iCloud Key-Value Storage** (iOS), a game progress snapshot (cars, drivers, coins, tuning chips, stage records, and permanent entitlements) may be backed up to your personal Google or Apple cloud storage so you can restore progress across devices.
-- **In-App Purchases:** Processed solely by **Google Play Billing** or **Apple StoreKit** (`com.hgworks.race.*`). We never receive credit card numbers or billing addresses—only purchase receipts/entitlement identifiers required to grant items and support *Restore Purchases*.
-- **Advertising (When Enabled):** Optional Rewarded Video ads and Interstitial ads are provided by **Google AdMob (Google LLC)**. Google may process advertising identifiers (Android Advertising ID; iOS IDFA only with your ATT consent), approximate IP-based location, device/OS metadata, ad impressions/interactions, and fraud-prevention signals under [Google's Privacy Policy](https://policies.google.com/privacy) and [Partner Sites Policy](https://policies.google.com/technologies/partner-sites). Purchasing *No Ads + 2x Coins* permanently removes interstitial ads.
-- **Optional Diagnostics & Crash Reporting:** Anonymized crash logs and performance diagnostics (via Google Play, Apple Diagnostics, or optional Firebase Analytics if enabled in a release build) are used solely to fix crashes and improve stability.
+- **In-App Purchases:** Processed solely by **Google Play Billing** (Google Play build), **Apple StoreKit** (iOS build), or **HUAWEI In-App Purchases (IAP)** (HUAWEI AppGallery international build) for `com.hgworks.race.*`. We never receive credit card numbers or billing addresses—only purchase receipts/entitlement identifiers required to grant items, aggregate anonymized revenue metrics, and support *Restore Purchases*.
+- **Analytics & Crash Reporting (Platform-Isolated):**
+  - **Google Play & iOS Builds:** Integrate **Google Analytics for Firebase** and **Firebase Crashlytics** (no Huawei HMS SDKs) to process Firebase Installation/App Instance IDs, anonymized gameplay interaction events (launches, stage results, store funnel), IP-derived approximate region, crash stack traces, device model, and OS/app version strictly to measure retention/balance and fix crashes under [Privacy and Security in Firebase](https://firebase.google.com/support/privacy).
+  - **HUAWEI AppGallery International Build:** Excludes all Google/Firebase/Apple SDKs and advertising SDKs, integrating only **HUAWEI IAP** and **HUAWEI Analytics Kit** under the [Huawei Consumer Business Privacy Statement](https://consumer.huawei.com/en/privacy/privacy-policy/).
+- **Advertising (When Enabled on Google Play / iOS):** Optional Rewarded Video ads and Interstitial ads are provided by **Google AdMob (Google LLC)**. Google may process advertising identifiers (Android Advertising ID; iOS IDFA only with your ATT consent), approximate IP-based location, device/OS metadata, ad impressions/interactions, and fraud-prevention signals under [Google's Privacy Policy](https://policies.google.com/privacy) and [Partner Sites Policy](https://policies.google.com/technologies/partner-sites). Purchasing *No Ads + 2x Coins* permanently removes interstitial ads.
 
 ### 3. Device Permissions
 - `INTERNET` & `ACCESS_NETWORK_STATE`: verify/restore purchases, optional cloud sync, and optional ads.
@@ -54,9 +57,11 @@ HGWorks Studio — `happygames1688@gmail.com`
 ### 2. 我们收集与处理的信息
 - **本地存档与设置（仅存本机）：** 车辆、车手、8 槽位改装数据、金币、芯片、关卡与漂移成绩、音效/震动/操控/语言设置均保存在您的设备本地。
 - **可选云端存档：** 当您登录 **Google Play 游戏服务**（Android）或 **Apple iCloud**（iOS）时，游戏进度快照（车辆、车手、金币、芯片、关卡成绩与永久权益）可备份至您的个人云存储，便于跨设备恢复。
-- **应用内购买：** 所有交易均由 **Google Play 结算** 或 **Apple StoreKit** 直接处理，我们不接触银行卡或账单地址，仅校验订单权益以发放道具及支持“恢复购买”。
-- **广告展示（启用时）：** 可选激励视频与插屏广告由 **Google AdMob** 提供，Google 可能会依其隐私政策处理广告 ID（Android AAID；iOS IDFA 仅在您通过 ATT 弹窗同意后获取）、IP 粗略位置、设备型号、广告交互及反作弊信息。购买 *去广告+双倍金币* 可永久移除插屏广告。
-- **可选崩溃与诊断日志：** 仅用于定位闪退、提升帧率与兼容性，不关联现实身份。
+- **应用内购买：** 所有交易均由 **Google Play 结算**（Google Play 版）、**Apple StoreKit**（iOS 版）或 **华为应用内支付 HUAWEI IAP**（华为 AppGallery 海外版）直接处理，我们不接触银行卡或账单地址，仅校验订单权益以发放道具、汇总匿名营收统计及支持“恢复购买”。
+- **统计分析与崩溃诊断（按渠道严格隔离）：**
+  - **Google Play 与 iOS 版本：** 集成 **Google Analytics for Firebase** 与 **Firebase Crashlytics**（不含华为 HMS SDK），处理 Firebase 安装/实例 ID、匿名关卡与商店交互事件、基于 IP 的粗略地区、崩溃堆栈、设备型号及系统/应用版本，仅用于分析活跃留存与修复闪退（参见 [Firebase 隐私与安全说明](https://firebase.google.com/support/privacy)）。
+  - **华为 AppGallery 海外版：** 不含 Google/Firebase/Apple SDK 及第三方广告 SDK，仅集成 **华为应用内支付（HUAWEI IAP）** 与 **华为分析服务（HUAWEI Analytics Kit）**（参见 [华为消费者业务隐私声明](https://consumer.huawei.com/cn/privacy/privacy-policy/)）。
+- **广告展示（Google Play / iOS 启用时）：** 可选激励视频与插屏广告由 **Google AdMob** 提供，Google 可能会依其隐私政策处理广告 ID（Android AAID；iOS IDFA 仅在您通过 ATT 弹窗同意后获取）、IP 粗略位置、设备型号、广告交互及反作弊信息。购买 *去广告+双倍金币* 可永久移除插屏广告。
 
 ### 3. 设备权限
 - `INTERNET` / `ACCESS_NETWORK_STATE`：校验恢复内购、可选云存档与广告加载。
