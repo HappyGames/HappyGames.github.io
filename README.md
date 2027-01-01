@@ -3,7 +3,7 @@
 Official website and legal/support portal for **HGWorks Studio** and our proprietary cross-platform C++17 2D/3D game engine **hgEngine**.
 
 - **Website**: https://happygames.github.io/
-- **Contact**: happygames1688@gmail.com
+- **Contact**: hgworkstudio@gmail.com
 
 ## Published Titles
 

@@ -5,7 +5,7 @@
 **Package / Bundle ID:** `com.hgworks.race`  
 **Effective Date:** December 23, 2026  
 **Last Updated:** December 29, 2026  
-**Contact Email:** `happygames1688@gmail.com`
+**Contact Email:** `hgworkstudio@gmail.com`
 
 ---
 
@@ -36,16 +36,16 @@ HGWorks Studio ("we", "us", or "our") respects your privacy. **Turbo Craft** (`c
 ### 5. Data Retention & Deletion
 - **Local Data:** Uninstall the app or clear app storage in OS Settings.
 - **Cloud Save Data:** Delete *Turbo Craft* data via *Google Play Games → Settings → Delete Play Games account & data* (Android) or *iOS Settings → Apple ID → iCloud → Manage Account Storage* (iOS).
-- **Direct Requests:** Email `happygames1688@gmail.com` (`Data Deletion Request — Turbo Craft`). We respond within 30 days.
+- **Direct Requests:** Email `hgworkstudio@gmail.com` (`Data Deletion Request — Turbo Craft`). We respond within 30 days.
 
 ### 6. Children's Privacy
-Turbo Craft is intended for a general audience. We do not knowingly collect personal information from children under 13 (or the applicable minimum age in your region). Parents or guardians may email `happygames1688@gmail.com` to request immediate deletion of any inadvertently received information.
+Turbo Craft is intended for a general audience. We do not knowingly collect personal information from children under 13 (or the applicable minimum age in your region). Parents or guardians may email `hgworkstudio@gmail.com` to request immediate deletion of any inadvertently received information.
 
 ### 7. WeChat MiniGame Edition
 The separate WeChat MiniGame build (*手搓车神*) runs solely within Tencent WeChat with no Google/Apple SDKs and no in-app purchases, using only WeChat storage and WeChat ad components subject to the [WeChat Privacy Protection Guidelines](https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=privacy).
 
 ### 8. Contact Us
-HGWorks Studio — `happygames1688@gmail.com`
+HGWorks Studio — `hgworkstudio@gmail.com`
 
 ---
 
@@ -75,7 +75,7 @@ HGWorks Studio — `happygames1688@gmail.com`
 ### 5. 数据删除方式
 - **本地存档：** 清除应用数据或卸载本游戏。
 - **云端存档：** 在 *Google Play 游戏 → 设置 → 删除 Play 游戏账号和数据*（Android）或 *iOS 设置 → Apple ID → iCloud → 管理账户存储空间*（iOS）中删除 **Turbo Craft** 数据。
-- **联系我们：** 发送邮件至 `happygames1688@gmail.com`（30 天内回复处理）。
+- **联系我们：** 发送邮件至 `hgworkstudio@gmail.com`（30 天内回复处理）。
 
 ### 6. 未成年人隐私保护
 本游戏面向全年龄段普通受众，不会在未经监护人同意的情况下有意收集 13 周岁以下（或适用司法辖区更高法定年龄）儿童的个人信息。如有需要，请随时邮件联系我们删除。
@@ -84,4 +84,4 @@ HGWorks Studio — `happygames1688@gmail.com`
 微信小游戏版本（*手搓车神*）仅在微信小游戏环境中运行，不包含 Google/Apple SDK，不含应用内付费，仅使用微信平台存储与广告组件并遵循微信隐私保护指引。
 
 ### 8. 联系我们
-HGWorks Studio — `happygames1688@gmail.com`
+HGWorks Studio — `hgworkstudio@gmail.com`
